@@ -3,6 +3,7 @@ import logo from "../assets/logo-sucule66.jpg"
 
 export default function Header({ cartCount, searchTerm, setSearchTerm }) {
   return (
+    <>
     <header
      className="flex justify-between items-center p-4 text-white"
      style={{ background:  " #FFFFFF" }}
@@ -40,8 +41,16 @@ export default function Header({ cartCount, searchTerm, setSearchTerm }) {
         )}
       </Link>
 
-    </header>
+    </header> 
+    <div className="text-center py-4 px-2  bg-[#E6DDCF] hover:bg-[#C6CBB9] transition">
+  <p className="text-lg font-medium text-gray-800">
+    Comprá online de forma simple
+  </p>
+  <p className="text-sm text-gray-600 mt-1">
+    Agregá productos al carrito y enviá tu pedido por WhatsApp
+  </p>
+</div>
+   </>
   );
 }
 
-  

@@ -1,16 +1,57 @@
-# React + Vite
+# 🛒 E-commerce con Panel de Administración (Firebase)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 🚀 Descripción
 
-Currently, two official plugins are available:
+Aplicación web de e-commerce que permite la visualización y gestión de productos en tiempo real mediante un panel de administración conectado a Firebase.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Este proyecto fue diseñado para simular una tienda online funcional, donde el administrador puede cargar, editar y eliminar productos directamente desde el celular, impactando automáticamente en la interfaz de usuario.
 
-## React Compiler
+## 🛠️ Tecnologías utilizadas
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* React
+* Firebase (Firestore)
+* Tailwind CSS
+* JavaScript
 
-## Expanding the ESLint configuration
+## ✨ Funcionalidades principales
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* Visualización de productos en tienda online
+* Panel de administración para:
+
+  * Crear productos
+  * Editar información
+  * Eliminar productos
+* Persistencia de datos en tiempo real con Firestore
+* Manejo de imágenes para productos
+* Interfaz responsive (adaptada a mobile)
+
+## 📱 Enfoque del proyecto
+
+Este proyecto pone foco en la **gestión dinámica de contenido**, permitiendo que un usuario administre una tienda sin necesidad de conocimientos técnicos.
+
+Se priorizó la integración con Firebase para simplificar el backend y lograr actualizaciones en tiempo real.
+
+## 📸 Demo
+
+👉 https://tienda-sucule66.vercel.app/
+
+## ⚙️ Instalación
+
+```bash
+git clone https://github.com/Gisela84spina/tienda-sucule66
+npm install
+npm run dev
+```
+
+## 📌 Estado del proyecto
+
+Proyecto funcional. Posibles mejoras futuras:
+
+* Sistema de autenticación para admin
+* Carrito de compras
+* Pasarela de pago
+
+## 👩‍💻 Autor
+
+Gisela Spina
+Portfolio: https://filotropo-dentronf.vercel.app
