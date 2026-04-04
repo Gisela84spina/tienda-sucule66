@@ -2,15 +2,16 @@
 
 ## 🚀 Descripción
 
-Aplicación web de e-commerce que permite la visualización y gestión de productos en tiempo real mediante un panel de administración conectado a Firebase.
+E-commerce desarrollado para un cliente real, que permite la gestión de productos en tiempo real mediante un panel de administración conectado a Firebase.
 
-Este proyecto fue diseñado para simular una tienda online funcional, donde el administrador puede cargar, editar y eliminar productos directamente desde el celular, impactando automáticamente en la interfaz de usuario.
+La aplicación está orientada a pequeños negocios, integrando un flujo de compra simple donde los pedidos se generan desde el carrito y se envían directamente por WhatsApp, facilitando la conversión sin necesidad de pasarela de pago.
 
 ## 🛠️ Tecnologías utilizadas
 
 * React
 * Firebase (Firestore)
 * Tailwind CSS
+* Cloudinary
 * JavaScript
 
 ## ✨ Funcionalidades principales
@@ -18,18 +19,18 @@ Este proyecto fue diseñado para simular una tienda online funcional, donde el a
 * Visualización de productos en tienda online
 * Panel de administración para:
 
-  * Crear productos
-  * Editar información
-  * Eliminar productos
+  * Crear, editar y eliminar productos
 * Persistencia de datos en tiempo real con Firestore
-* Manejo de imágenes para productos
-* Interfaz responsive (adaptada a mobile)
+* Gestión de imágenes mediante Cloudinary
+* Carrito de compras
+* Envío de pedidos por WhatsApp con detalle de productos
+* Interfaz responsive (mobile-first)
 
-## 📱 Enfoque del proyecto
+## 🧩 Caso de uso real
 
-Este proyecto pone foco en la **gestión dinámica de contenido**, permitiendo que un usuario administre una tienda sin necesidad de conocimientos técnicos.
+Este proyecto fue desarrollado para un negocio real, permitiendo al cliente gestionar su catálogo de forma autónoma desde el celular.
 
-Se priorizó la integración con Firebase para simplificar el backend y lograr actualizaciones en tiempo real.
+Actualmente se encuentra en uso para la publicación de productos y gestión de pedidos.
 
 ## 📸 Demo
 
@@ -44,12 +45,11 @@ npm run dev
 ```
 
 ## 📌 Estado del proyecto
+Proyecto funcional en producción. Posibles mejoras futuras:
 
-Proyecto funcional. Posibles mejoras futuras:
-
-* Sistema de autenticación para admin
-* Carrito de compras
-* Pasarela de pago
+- Sistema de autenticación para administración
+- Integración de pagos online
+- Paginación o carga progresiva de productos para mejorar la escalabilidad
 
 ## 👩‍💻 Autor
 
